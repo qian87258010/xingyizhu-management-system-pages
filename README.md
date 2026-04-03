@@ -58,16 +58,15 @@
 ### 本地运行
 
 ```bash
-# 1. 克隆或下载项目
-cd 星奕筑管理系统
-
-# 2. 安装依赖
+# 1. 推荐使用 Node.js 20 或 22 LTS
+# 2. 克隆或下载项目后进入目录
+# 3. 安装依赖
 npm install
 
-# 3. 启动开发服务器
+# 4. 启动开发服务器
 npm run dev
 
-# 4. 在浏览器打开 http://localhost:5173
+# 5. 在浏览器打开 http://localhost:5173
 ```
 
 ### 部署到网页（推荐）⭐
@@ -99,8 +98,8 @@ chmod +x quick-start.sh
 ### 打包成 Mac 应用
 
 ```bash
-# 1. 安装 Electron 依赖
-npm install --save-dev electron electron-builder concurrently wait-on cross-env
+# 1. 安装项目依赖
+npm install
 
 # 2. 打包应用
 npm run dist:mac
@@ -197,6 +196,7 @@ npm run dist:mac
 
 ## 📝 注意事项
 
+1. **Node 版本**：推荐使用 Node.js 20 或 22 LTS；Node 25 及以上可能出现依赖安装问题
 1. **首次打开应用**：macOS 可能提示"来自身份不明的开发者"，需要右键点击"打开"
 2. **数据存储**：应用数据存储在 `~/Library/Application Support/星奕筑管理系统/`
 3. **图标**：可以在 `build/icon.png` 放置自定义应用图标（1024x1024px）

@@ -24,10 +24,9 @@ npm run dev
 
 ### 准备工作
 
-1. **安装 Electron 相关依赖**
-```bash
-npm install --save-dev electron electron-builder concurrently wait-on cross-env
-```
+1. **确认 Node.js 版本**
+- 推荐使用 Node.js 20 或 22 LTS
+- 不建议使用 Node.js 25 及以上版本
 
 2. **（可选）准备应用图标**
 - 在 `build/` 文件夹中放置 1024x1024px 的 PNG 图标
@@ -97,8 +96,8 @@ release/
 如果想在 Electron 窗口中开发（实时预览）：
 
 ```bash
-# 1. 安装开发依赖（如果还没安装）
-npm install --save-dev electron electron-builder concurrently wait-on cross-env
+# 1. 安装依赖（如果还没安装）
+npm install
 
 # 2. 启动 Electron 开发模式
 npm run electron:dev
@@ -113,7 +112,7 @@ npm run electron:dev
 ## 📋 系统要求
 
 ### 开发环境
-- Node.js 18+
+- Node.js 20 或 22 LTS
 - npm 或 pnpm
 - macOS（用于打包 Mac 应用）
 
@@ -128,7 +127,7 @@ npm run electron:dev
 ### 问题1：打包时提示缺少依赖
 **解决方案：**
 ```bash
-npm install --save-dev electron electron-builder concurrently wait-on cross-env
+npm install
 ```
 
 ### 问题2：首次打开应用提示"无法打开，因为来自身份不明的开发者"

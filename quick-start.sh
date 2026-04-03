@@ -16,6 +16,13 @@ fi
 echo "✅ Node.js 版本：$(node -v)"
 echo ""
 
+NODE_MAJOR=$(node -p "process.versions.node.split('.')[0]")
+if [ "$NODE_MAJOR" -lt 20 ] || [ "$NODE_MAJOR" -ge 25 ]; then
+    echo "⚠️  当前 Node.js 版本不在推荐范围内"
+    echo "建议使用 Node.js 20 或 22 LTS 运行此项目"
+    echo ""
+fi
+
 # 菜单选择
 echo "请选择操作："
 echo ""
